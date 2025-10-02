@@ -1,12 +1,44 @@
 .navbar {
     max-width: 1490px;
     height: 70px;
-    background-color: orange;
+    background-color: transparent;
     display: flex;
     align-items: center;
-    flex-direction: row;
-    justify-content: flex-end;
+    justify-content: space-between;
+    padding-left: 163px;
+    padding-right: 135px;
 }
 
+.get-app {
+    border-radius: 15px;
+    border-color: gray;
+    border-width: 1px;
+    width: 115px;
+    height: 30px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3685BC;
 
+}
+
+.right-side {
+    list-style-type: None;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.left-side {
+    list-style-type: none;
+}
+
+.left-side li, .right-side li {
+    display: inline-block;
+}
+
+.left-side li p, .right-side li p {
+    font-family: Arial, Helvetica, sans-serif;
+}
 
