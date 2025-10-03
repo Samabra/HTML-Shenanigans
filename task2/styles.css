@@ -1,14 +1,12 @@
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 1490px;
+.content {
+    max-width: 1490px;
+    height: 1250px;
 }
 
-
 .navbar {
-    width: 1490px;
+    max-width: 1490px;
     height: 70px;
-    background-color: transparent;
+    background-color: orange;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -16,17 +14,24 @@ html, body {
 
 .get-app {
     border-radius: 15px;
-    border-color: gray;
-    border-width: 1px;
+    border-width: 1px; 
+    border-color:#ECECEC;
     width: 115px;
     height: 30px;
     background-color: transparent;
-    display: flex;
+    display: inline-flex;
     justify-content: center;
     align-items: center;
     color: #3685BC;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
 
 }
+
+.get-app:active {
+    box-shadow: none;
+}
+
 
 .right-side {
     list-style-type: None;
@@ -49,6 +54,13 @@ html, body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.download-icon {
+    fill: currentColor;
+    width: 1em;
+    height: 1em;
+    margin-left: 0.5em;
+}
+
 .hero-image {
     background-image: url(assets/header.png);
     background-size: cover;
@@ -56,4 +68,30 @@ html, body {
     background-repeat: no-repeat;
     height: 240px;
     width: 100%;
+    margin-bottom: 35px;
+}
+
+.deals-navbar {
+    width: 1200px;
+    height: 50px;
+    margin: 0 auto;
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+}
+
+.deal-types {
+    list-style-type: None;
+    align-items: center;
+}
+
+.deal-types li {
+    display: inline-block;
+}
+
+.deals-types li p {
+    font-family: Arial, Helvetica, sans-serif;
 }
