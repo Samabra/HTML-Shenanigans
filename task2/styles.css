@@ -11,6 +11,7 @@ html, body {
     justify-content: space-between;
 }
 
+
 .get-app {
     border-radius: 15px;
     border:1px solid #ECECEC;
@@ -44,17 +45,38 @@ html, body {
     padding-left: 170px;
 }
 
-.left-side li, .right-side li {
-    display: inline-block;
+.left-side li select {
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    width: fit-content;
 }
 
-.left-side li p, .right-side li p {
+.nav-button {
     font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    appearance: none;
+    background-color: transparent;
+    outline: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+
+.shop-travel {
+    border: none;
+    outline: none;
+
 }
 
 .left-side li p, .right-side li p:hover{
     cursor: pointer;
 }
+
+
 
 .download-icon {
     fill: currentColor;
@@ -213,6 +235,9 @@ html, body {
     pointer-events: none;
 }
 
+.text {
+    font-family: Arial, Helvetica, sans-serif;
+}
 
 
 
