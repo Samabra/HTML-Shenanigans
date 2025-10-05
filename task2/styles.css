@@ -132,6 +132,7 @@ html, body {
 
 .search-bar {
     margin: 0 auto;
+    margin-bottom: 75px;
     display: flex;
     width: 1200px;
     align-items: center;
@@ -235,9 +236,24 @@ html, body {
     pointer-events: none;
 }
 
-.text {
+.hotel-deals {
+    width: 1140px;
+    height: 60px;
+    margin: 0 auto;
+    text-align: center;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+.hotel-deals h2 {
+    text-align: left;
+    font-weight: normal;
+}
+
+.hotel-deals p {
+    font-size: 14px;
+}
+
+
 
 
 
