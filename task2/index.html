@@ -32,14 +32,15 @@
             </ul>
         </div>
         <form class="search-bar">
-            <input for="check-in"type="text" class="location-search" placeholder="Going to" />
+            <input id="check-in" type="text" class="location-search" placeholder="Going to" />
             <label for="Check-In" class="check-in">Check-in</label>
             <input id="Check-In" type="text" class="select-date" placeholder="Select Date" onfocus="(this.type='date')" onblur="(this.type='text')" />
             <label for="Check-Out" class="check-out">Check-out</label>
             <input id="Check-Out" type="text" class="select-date" placeholder="Select Date" onfocus="(this.type='date')" onblur="(this.type='text')" />
-            <select class="guests">
+            <label for="number-guests" class="guests-label">Guests</label>
+            <select id="number-guests" class="guests">
                 <option value="1R1G">1 room, 1 traveller</option>
-                <option value="1R2G">1 room, 2 travellers</option>
+                <option value="1R2G" selected>1 room, 2 travellers</option>
                 <option value="2R2G">2 rooms, 2 travellers</option>
                 <option value="2R3G">2 rooms, 3 travellers</option>
                 <option value="3R3G">3 rooms, 3 travellers</option>
