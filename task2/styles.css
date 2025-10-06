@@ -1,7 +1,6 @@
 html, body {
     padding:0;
     margin:0;
-    position: relative;
 }
 .navbar {
     width: 1490px;
@@ -256,20 +255,26 @@ html, body {
 
 
 .gold-coast-deals {
-    width: 1140px;
+    width: 1130px;
     height: 550px;
-    position: absolute;
-    left: 150px;
+    margin-left: 145px;
     font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    margin-top: 85px;
+}
+
+.gold-coast-deals h2 {
+    font-weight: normal;
 }
 
 .offers {
-    width: 1140px;
+    width: 100%;
     height: max-content;
     list-style-type: None;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding: 0;
 }
 
 .offers li div {
@@ -282,6 +287,7 @@ html, body {
 .offers li div img {
     height: 203px;
     width: 100%;
+    border-radius: 15px;
 }
 
 
