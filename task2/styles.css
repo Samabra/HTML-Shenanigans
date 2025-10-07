@@ -350,3 +350,51 @@ html, body {
     font-size: 20px;
     color: #2D2D2D;
 }
+
+.slashed-price {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #2D2D2D;
+    text-decoration: line-through;
+    position: relative;
+    top: -2px;
+    background-image: url(assets/info-icon.svg);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 17px 17px;
+    padding-right: 17px;
+    display: inline-block;
+
+}
+
+.hotel-details {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #2D2D2D;
+}
+
+.mates-rates {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    background-image: url(assets/thumbs-up.svg);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: 2em;
+    display: inline-block;
+    background-color: #1A72B3;
+    padding: 6px;
+    color: white;
+    border: 1px;
+    border-radius: 4px;
+    position: relative;
+    padding-left: 22px;
+}
+
+.membership {
+    border-radius: 15px;
+    border:1px solid #ECECEC;
+    appearance: none;
+    outline: none;
+    height: 30px;
+    padding: 10px;
+}
