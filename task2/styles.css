@@ -332,3 +332,16 @@ html, body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
 }
+
+.hotel-location {
+    color: #2D2D2D;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.current-price {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #2D2D2D;
+}
