@@ -2,3 +2,14 @@ html body {
     padding: 0;
     margin: 0;
 }
+
+.subscription-packages {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.benefits {
+    text-align: center;
+    font-family: sans-serif;
+}
+
