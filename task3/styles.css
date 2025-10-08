@@ -6,6 +6,9 @@ html body {
 .hero {
     text-align: center;
     font-family: 'Abril Fatface', serif;
+    background-color: #0B162F;
+    color: white;
+    padding: 24px 16px 28px;
 }
 .subscription-packages {
     text-align: center;
@@ -19,11 +22,33 @@ html body {
 
 
 .specific-plans {
+    position: relative;
+    padding: 40px 16px;
+    max-width: 1200px;
+    margin: 0 auto 20px;
     display: grid;
     grid-template-columns: 1fr;
-    max-width: 100%;
-    background-color: ;
+    gap: 16px;
+  
 }
+
+.specific-plans::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+.display-plan {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+    text-align: center;
+}
+
 
 
 
