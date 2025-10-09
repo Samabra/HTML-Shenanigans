@@ -7,10 +7,10 @@ html body {
     text-align: center;
     font-family: 'Abril Fatface', serif;
     position: relative;
-    z-index: 1;
+    z-index: 0;
     background-color: #0B162F;
     color: white;
-    padding: 36px 16px 60px;
+    padding: 60px 16px 100px;
 }
 .subscription-packages {
     text-align: center;
@@ -25,12 +25,15 @@ html body {
 
 .specific-plans {
     position: relative;
-    padding: 50px 16px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 0 16px;
     max-width: 1200px;
-    margin: -60px auto 0;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
+    margin: -120px auto 40px;
+    gap: 24px;
+    z-index: 1;
   
 }
 
@@ -39,7 +42,6 @@ html body {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: #0b213f;
 }
 .display-plan {
     background: #fff;
@@ -47,6 +49,9 @@ html body {
     padding: 18px 16px;
     box-shadow: 0 6px 18px rgba(0,0,0,.08);
     text-align: center;
+    width: 100%;
+    max-width: 320px;
+    flex: 1 1 320px;
 }
 .display-plan .subscribers-choice {
     background: #d83a36;
@@ -67,23 +72,24 @@ html body {
     margin: 4px 0 6px;
 }
 
-.plan-type h1{
+.plan-type h1,
+.plan-type h2 {
     font-family: 'Abril Fatface' serif;
     font-size: 22px;
-    line-height: 1.15px;
+    line-height: 1.15;
     margin: 4px 0 10px;
     color: #1c1c1c;
 }
 
 .price {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: baseline;
     gap: 8px;
-    margin: 6px 0 10px;
+    margin: 6px 0 12px;
 }
 
-.price h1 {
+.price h1, 
+.price h2 {
     margin: 0;
     font-size: 28px;
     color: #0b213f;
@@ -118,7 +124,8 @@ html body {
 .toggle-button {
     display: flex;
     justify-content: center;
-    margin: 18px 0 6px;
+    background: #fff;
+    padding: 30px 0 10px;
 }
 
 main > span {
@@ -126,6 +133,7 @@ main > span {
     text-align: center;
     color: #1953b2;
     font-weight: 700;
+    margin-bottom: 40px;
 }
 
 @media (min-wdith: 700px) {
@@ -141,36 +149,41 @@ main > span {
         gap: 24px;
         padding: 70px 0;
     }
-    .plan-type h1 {
+    .plan-type h1,
+    .plan-type h2 {
         font-size: 24px;
     }
-    .price h1 {
+    .price h1,
+    .price h2 {
         font-size: 32px;
     }
 }
 
 .benefits {
     background-color: #f5f6f8;
-    padding: 0 16px;
+    padding: 40px 16px;
     color: #1c1c1c;
     max-width: 1200px;
-    margin: 40px auto 80px;
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
 }
 
 .benefits-text h1 {
     font-family: 'Abril Fatface', serif;
     font-size: 28px;
-    line-height: 1.15;
+    line-height: 1.2;
     text-align: left;
     margin: 0 0 8px;
     color: #0b213f;
 }
 
 .red-accent {
-    width: 40px;
+    width: 45px;
     height: 3px;
     background-color: #d83a36;
-    margin: 6px 0 24px;
+    margin-bottom: 24px;
 }
 
 .benefits-list {
@@ -184,14 +197,13 @@ main > span {
 
 .benefit-summary {
     display: grid;
-    grid-template-columns: 24px 1fr;
-    gap: 12px;
+    grid-template-columns: 28px 1fr;
+    gap: 14px;
     align-items: start;
 }
 
 .benefit-summary::before {
     content: "";
-    display: inline-block;
     width: 24px;
     height: 24px;
     background-color: #0b213f;
@@ -200,7 +212,7 @@ main > span {
 
 .benefit-area h2 {
     font-family: 'Abril Fatface', serif;
-    font-size: 18px;
+    font-size: 20px;
     line-height: 1.2;
     margin: 0 0 4px;
 }
@@ -219,6 +231,14 @@ main > span {
         align-items: start;
         column-gap: 40px;
     }
+    .plan-type h1,
+    .plan-type h2 {
+        font-size: 24px;
+    }
+    .price h1,
+    .price h2 {
+        font-size: 32px;
+    }
 
     .benefits-text {
         position: sticky;
@@ -235,8 +255,12 @@ main > span {
     }
 
     .benefits-list {
-        grid-template-columns: repeat(2, minmax(0,1fr));
+        grid-template-columns: 1fr 1fr;
         gap: 28px 32px;
+    }
+
+    .benefits-text {
+        text-align: left;
     }
     .benefit-area h2 {
         font-size: 20px;
