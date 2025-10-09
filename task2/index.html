@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>pictocodeTask2</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <nav class="navbar">
+            <ul class="left-side">
+                <li><select>
+                    <option value="">Shop Travel</options>
+                    <option value="economy">Economy</option>
+                    <option value="business">Business</option>
+                    <option value="first-class">First Class</option>
+                    <option value="vip">VIP</option>
+                </select></li>
+            </ul>
+            <ul class="right-side">
+                <li>
+                    <button class="get-app">
+                        Get the app <svg class="download-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.5 3a.5.5 0 0 0-.5.5v8.086l-3.5-3.5c-.178-.178-.5-.051-.5.207v1.914a.5.5 0 0 0 .146.354l4.147 4.146a1 1 0 0 0 1.414 0l4.147-4.146a.5.5 0 0 0 .146-.354V8.293c0-.258-.322-.385-.5-.207l-3.5 3.5V3.5a.5.5 0 0 0-.5-.5h-1z"></path><path d="M3.5 14a.5.5 0 0 0-.5.5V17a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5V17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-2.5a.5.5 0 0 0-.5-.5h-1z"></path></svg>
+                    </button>
+                </li>
+                <li><button class="nav-button">List your property</button></li>
+                <li><button class="nav-button">Support</p></button>
+                <li><button class="nav-button">Trips</p></button>
+                <li><button class="nav-button">Sign In</p></button>
+            </ul>
+        </nav>
+        <div class="hero-image">
+        </div>
+        <div class="deals-navbar">
+            <ul class="deal-types">
+                <li><p>Accommodation</p></li>
+                <li><p>Holiday rentals</p></li>
+                <li><p>Flights</p></li>
+                <li><p>Car Hire</p></li>
+                <li><p>Activities</p></li>
+            </ul>
+        </div>
+        <form class="search-bar">
+            <input id="check-in" type="text" class="location-search" placeholder="Going to" />
+            <label for="Check-In" class="check-in">Check-in</label>
+            <input id="Check-In" type="text" class="select-date" placeholder="Select Date" onfocus="(this.type='date')" onblur="(this.type='text')" />
+            <label for="Check-Out" class="check-out">Check-out</label>
+            <input id="Check-Out" type="text" class="select-date" placeholder="Select Date" onfocus="(this.type='date')" onblur="(this.type='text')" />
+            <label for="number-guests" class="guests-label">Guests</label>
+            <select id="number-guests" class="guests">
+                <option value="1R1G">1 room, 1 traveller</option>
+                <option value="1R2G" selected>1 room, 2 travellers</option>
+                <option value="2R2G">2 rooms, 2 travellers</option>
+                <option value="2R3G">2 rooms, 3 travellers</option>
+                <option value="3R3G">3 rooms, 3 travellers</option>
+                <option value="3R4G">3 rooms, 4 travellers</option>
+                <option value="3R5G">3 rooms, 5 travellers</option>
+                <option value="3R6G">3 rooms, 6 travellers</option>
+                <option value="More Rooms">3+ rooms, 6+ travellers</option>
+            </select>
+            <input type="submit" value="Search" class="submit-search" />
+        </form>
+        <div class="hotel-deals">
+            <h2>Beach Hotel Deals</h2>
+            <p>There's only one place where running in slow motion is the preferred mode of transportation. The beach! Be a watcher of the bay and save on select hotels in these beach destinations.</p>
+        </div>
+        <div class="gold-coast-deals">
+            <h2>Gold Coast Hotel Deals</h2>
+            <p>Showing deals for: <b> 10 Oct - 12 Oct</b></p>
+            <ul class="offers">
+                <li>
+                    <div>
+                        <img src="assets/property_1.png" alt="property1" class="hotel-image" />
+                        <button class="arrow-next">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z"></path></svg>
+                        </button>
+                        <button class="arrow-prev">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59z"></path></svg>
+                        </button>
+                        <span class="ratings">10</span>
+                        <span class="review">Exceptional</span>
+                        <span class="number-reviews">(15 reviews)</span>
+                        <br>
+                        <br>
+                        <span class="hotel-name">Verandah House Country Estate</span>
+                        <br>
+                        <span class="hotel-location">Tamborine Mountain</span>
+                        <br>
+                        <br>
+                        <br>
+                        <span class="current-price">AU$1,381</span>
+                        <span class="slashed-price">AU$1,394</span>
+                        <br>
+                        <span class="hotel-details">for 2 nights, 1 room</span>
+                        <br>
+                        <span class="hotel-details">AU$691 per night</span>
+                        <br>
+                        <span class="hotel-details">includes taxes & fees</span>
+                        <br>
+                        <br>
+                        <span class="green-box">1% off</span>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="assets/property_2.png" alt="property2" class="hotel-image"/>
+                        <button class="arrow-next">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z"></path></svg>
+                        </button>
+                        <button class="arrow-prev">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59z"></path></svg>
+                        </button>
+                        <span class="ratings">8.8</span>
+                        <span class="review">Excellent</span>
+                        <span class="number-reviews">(58 reviews)</span>
+                        <br>
+                        <br>
+                        <span class="hotel-name">19th Avenue On The Beach</span>
+                        <br>
+                        <span class="hotel-location">Gold Coast</span>
+                        <br>
+                        <br>
+                        <br>
+                        <span class="current-price">AU$1,222</span>
+                        <span class="slashed-price">AU$1,358</span>
+                        <br>
+                        <span class="hotel-details">for 2 nights, 1 room</span>
+                        <br>
+                        <span class="hotel-details">AU$611 per night</span>
+                        <br>
+                        <span class="hotel-details">includes taxes & fees</span>
+                        <br>
+                        <br>
+                        <span class="mates-rates">Mates Rates available</span>
+                        <br>
+                        <br>
+                        <button class="membership">Sign in for member prices</button>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="assets/property_3.png" alt="property3" class="hotel-image"/>
+                        <button class="arrow-next">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z"></path></svg>
+                        </button>
+                        <button class="arrow-prev">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59z"></path></svg>
+                        </button>
+                        <span class="ratings">9.4</span>
+                        <span class="review">Exceptional</span>
+                        <span class="number-reviews">(1,100 reviews)</span>
+                        <br>
+                        <br>
+                        <span class="hotel-name">RACV Royal Pines Resort Gold Coast</span>
+                        <br>
+                        <span class="hotel-location">Gold Coast</span>
+                        <br>
+                        <br>
+                        <span class="current-price">AU$1,079</span>
+                        <span class="slashed-price">AU$1,098</span>
+                        <br>
+                        <span class="hotel-details">for 2 nights, 1 room</span>
+                        <br>
+                        <span class="hotel-details">AU$540 per night</span>
+                        <br>
+                        <span class="hotel-details">includes taxes & fees</span>
+                        <br>
+                        <br>
+                        <span class="green-box">2% off</span>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="assets/property_4.png" alt="property4" class="hotel-image"/>
+                        <button class="arrow-next">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z"></path></svg>
+                        </button>
+                        <button class="arrow-prev">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59z"></path></svg>
+                        </button>
+                        <span class="ratings">8.6</span>
+                        <span class="review">Excellent</span>
+                        <span class="number-reviews">(1,001 reviews)</span>
+                        <br>
+                        <br>
+                        <span class="hotel-name">Imperial Hotel Gold Coast</span>
+                        <br>
+                        <span class="hotel-location">Gold Coast</span>
+                        <br>
+                        <br>
+                        <br>
+                        <span class="current-price">AU$1,074</span>
+                        <span class="slashed-price">AU$1,193</span>
+                        <br>
+                        <span class="hotel-details">for 2 nights, 1 room</span>
+                        <br>
+                        <span class="hotel-details">AU$537 per night</span>
+                        <br>
+                        <span class="hotel-details">includes taxes & fees</span>
+                        <br>
+                        <br>
+                        <span class="mates-rates">Mates Rates available</span>
+                        <br>
+                        <br>
+                        <button class="membership">Sign in for member prices</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </body>
+</html>
