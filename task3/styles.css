@@ -194,6 +194,53 @@ main > span {
     gap: 16px;
 }
 
+.benefit-summary::before {
+    content: "";
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background-color: #0b213f;
+
+}
+
+.benefit-area h2 {
+    font-family: 'Abril Fatface', serif;
+    font-size: 18px;
+    margin: 0 0 4px;
+}
+
+.benefit-area p {
+    margin: 0;
+    font-size: 14px;
+    color: #444;
+    line-height: 1.4;
+}
+
+@media (min-width: 1200px) {
+    .benefits {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+        gap: 40px;
+    }
+
+    .benefits-text {
+        position: sticky;
+        top: 120px;
+    }
+
+    .benefits-text h1 {
+        font-size: 36px;
+    }
+
+    .benefits-list {
+        gap: 28px;
+    }
+    .benefit-area h2 {
+        font-size: 20px;
+    }
+
+}
 
 
 
