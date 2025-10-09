@@ -6,9 +6,12 @@ html body {
 .hero {
     text-align: center;
     font-family: 'Abril Fatface', serif;
+    position: relative;
+    z-index: 1;
     background-color: #0B162F;
     color: white;
     padding: 24px 16px 28px;
+    padding-bottom: 60px;
 }
 .subscription-packages {
     text-align: center;
@@ -26,6 +29,7 @@ html body {
     padding: 40px 16px;
     max-width: 1200px;
     margin: 0 auto 20px;
+    margin-top: -60px;
     display: grid;
     grid-template-columns: 1fr;
     gap: 16px;
@@ -148,6 +152,46 @@ main > span {
     .price h1 {
         font-size: 32px;
     }
+}
+
+.benefits {
+    background-color: #f5f6f8;
+    padding: 60px 20px 80px;
+    font-family: Arial, sans-serif;
+    color: #1c1c1c;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.benefits-text h1 {
+    font-family: 'Abril Fatface', serif;
+    font-size: 28px;
+    line-height: 1.2;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #0b213f;
+}
+
+.red-accent {
+    width: 40px;
+    height: 3px;
+    background-color: #d83a36;
+    margin: 6px 0 24px;
+}
+
+.benefits-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.benefit-summary {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
 }
 
 
