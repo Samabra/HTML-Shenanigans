@@ -114,7 +114,12 @@ html, body {
     color: #142033; 
 }
 
-
+.check-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 3px;
+}
 
 .subscription-features li::before {
     content: "";
