@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
-html body {
+html, body {
     padding: 0;
     margin: 0;
+    background-color: #f5f6f8;
 }
 .hero {
     text-align: center;
@@ -16,12 +17,6 @@ html body {
     text-align: center;
     font-family: sans-serif;
 }
-
-.benefits {
-    text-align: center;
-    font-family: sans-serif;
-}
-
 
 .specific-plans {
     position: relative;
@@ -124,7 +119,7 @@ html body {
 .toggle-button {
     display: flex;
     justify-content: center;
-    background: #fff;
+    background-color: #f5f6f8;
     padding: 30px 0 10px;
 }
 
@@ -160,21 +155,25 @@ main > span {
 }
 
 .benefits {
-    background-color: #f5f6f8;
     padding: 40px 16px;
     color: #1c1c1c;
     max-width: 1200px;
-    margin: 60px auto;
+    margin: 80px auto;
     display: flex;
     flex-direction: column;
+    align-items: center;
+    text-align: center;
     gap: 24px;
 }
 
+.benefits-text {
+    text-align: center;
+}
 .benefits-text h1 {
     font-family: 'Abril Fatface', serif;
     font-size: 28px;
     line-height: 1.2;
-    text-align: left;
+    text-align: center;
     margin: 0 0 8px;
     color: #0b213f;
 }
@@ -183,7 +182,7 @@ main > span {
     width: 45px;
     height: 3px;
     background-color: #d83a36;
-    margin-bottom: 24px;
+    margin-top: 8px;
 }
 
 .benefits-list {
@@ -196,10 +195,10 @@ main > span {
 }
 
 .benefit-summary {
-    display: grid;
-    grid-template-columns: 28px 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 14px;
-    align-items: start;
+    align-items: center;
 }
 
 .benefit-summary::before {
@@ -208,12 +207,15 @@ main > span {
     height: 24px;
     background-color: #0b213f;
     border-radius: 4px;
+    flex-shrink: 0;
 }
 
+.benefit-area {
+    max-width: 600px;
+}
 .benefit-area h2 {
     font-family: 'Abril Fatface', serif;
     font-size: 20px;
-    line-height: 1.2;
     margin: 0 0 4px;
 }
 
@@ -229,7 +231,8 @@ main > span {
         display: grid;
         grid-template-columns: 1fr 2fr;
         align-items: start;
-        column-gap: 40px;
+        text-align: left;
+        column-gap: 60px;
     }
     .plan-type h1,
     .plan-type h2 {
@@ -241,26 +244,24 @@ main > span {
     }
 
     .benefits-text {
-        position: sticky;
-        top: 120px;
-        align-self: start;
+        grid-column: 1;
+        text-align: left;
+        align-items: flex-start;
     }
 
     .benefits-text h1 {
         font-size: 44px;
     }
 
+
     .red-accent {
         margin-left: 0;
     }
 
     .benefits-list {
-        grid-template-columns: 1fr 1fr;
-        gap: 28px 32px;
-    }
-
-    .benefits-text {
-        text-align: left;
+        grid-column: 2;
+        grid-template-columns: 1fr;
+        gap: 24px;
     }
     .benefit-area h2 {
         font-size: 20px;
