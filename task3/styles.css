@@ -116,11 +116,16 @@ html, body {
     cursor: pointer;
 }
 
-.toggle-button {
+.pricing-toggle {
     display: flex;
+    align-items: center;
     justify-content: center;
-    background-color: #f5f6f8;
-    padding: 30px 0 10px;
+    gap: 14px;
+    background: #f5f6f8;
+    padding:24px 0 8px;
+    font: 700 12px/1 Arial, sans-serif;
+    letter-spacing:.2px;
+    color:#7A8AA5;
 }
 
 main > span {
@@ -191,25 +196,23 @@ main > span {
     padding: 0;
     display: grid;
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 24px;
 }
 
 .benefit-summary {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    row-gap: 10px;
 }
 
-.benefit-summary::before {
-    content: "";
-    width: 24px;
-    height: 24px;
-    background-color: #0b213f;
-    border-radius: 4px;
-    flex-shrink: 0;
+.benefit-icon {
+    width: 32px;
+    height: 32px;
+    display: block;
+    margin: 0 auto;
 }
-
 .benefit-area {
     max-width: 600px;
 }
@@ -246,7 +249,10 @@ main > span {
     .benefits-text {
         grid-column: 1;
         text-align: left;
-        align-items: flex-start;
+    }
+
+    .benefits-list {
+        grid-column: 2;
     }
 
     .benefits-text h1 {
@@ -256,15 +262,29 @@ main > span {
 
     .red-accent {
         margin-left: 0;
+        margin-right: 0;
     }
 
     .benefits-list {
         grid-column: 2;
-        grid-template-columns: 1fr;
-        gap: 24px;
+        justify-items:start;
+        text-align: left;
+    }
+
+    .benefit-summary {
+        grid-template-columns: 36px 1fr;
+        column-gap: 14px;
+        justify-items: start;
+        text-align: left;
+    }
+
+    .benefit-icon {
+        width: 28px;
+        height: 28px;
+        margin: 4px 0 0;
     }
     .benefit-area h2 {
-        font-size: 20px;
+        text-align: left;
     }
 
 }
