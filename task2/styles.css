@@ -1,0 +1,475 @@
+html, body {
+    padding:0;
+    margin:0;
+}
+.navbar {
+    width: 1490px;
+    height: 70px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.get-app {
+    border-radius: 15px;
+    border:1px solid #ECECEC;
+    appearance: none;
+    outline: none;
+    width: 115px;
+    height: 30px;
+    background-color: transparent;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: #3685BC;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+
+}
+
+
+
+
+
+.right-side {
+    list-style-type: None;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin: 0;
+    padding-right: 135px;
+}
+
+.left-side {
+    list-style-type: none;
+    margin:0;
+    padding-left: 170px;
+}
+
+.left-side li select {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2D2D2D;
+    border: none;
+    outline: none;
+    width: fit-content;
+}
+
+.nav-button {
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    appearance: none;
+    background-color: transparent;
+    outline: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+
+.shop-travel {
+    border: none;
+    outline: none;
+
+}
+
+.left-side li p, .right-side li p:hover{
+    cursor: pointer;
+}
+
+
+
+.download-icon {
+    fill: currentColor;
+    width: 1em;
+    height: 1em;
+    margin-left: 0.5em;
+}
+
+.hero-image {
+    background-image: url(assets/header.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 240px;
+    max-width: 1490px;
+    margin-bottom: 35px;
+}
+
+.deals-navbar {
+    width: 1200px;
+    height: 50px;
+    margin: 0 auto;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid gray;
+    margin-bottom: 23px;
+}
+
+.deal-types {
+    list-style-type: None;
+    display: flex;
+    gap: 32px;
+}
+
+.deal-types li {
+    display: inline-block;
+}
+
+.deal-types li p {
+    font-family: Arial, Helvetica, sans-serif;
+    width: max-content;
+    color: #2D2D2D;
+}
+
+.deal-types li p:hover {
+    color: #50752C;
+    text-decoration: underline;
+    text-underline-offset: 19px;
+    text-decoration-color: #50752C;
+    cursor: pointer;
+}
+
+.search-bar {
+    margin: 0 auto;
+    margin-bottom: 75px;
+    display: flex;
+    width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+    position:relative;
+
+}
+
+.location-search {
+    width: 386px;
+    height: 48px;
+    border-radius: 8px;
+    outline: none;
+    appearance: none;
+    border: 1px solid #858585;
+    background-image: url(assets/pin-icon.svg);
+    background-repeat: no-repeat;
+    background-position: left 16px center;
+    background-size: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2D2D2D;
+    padding-left: 50px;
+}
+
+.select-date {
+    width: 160px;
+    height: 48px;
+    border-radius: 8px;
+    border: 1px solid #858585;
+    background-image: url(assets/calender-icon.svg);
+    background-repeat: no-repeat;
+    background-position: left 15px center;
+    background-size: 1.5em;
+    color: transparent;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2D2D2D;
+
+}
+
+.select-date::placeholder {
+    position: relative;
+    top: 5px;
+    padding-left: 45px;
+}
+
+.select-date::-webkit-calendar-picker-indicator {
+    color: transparent;
+    width: 100%;
+    height: 100%; 
+}
+.check-in {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #2D2D2D;
+    position: absolute;
+    top: 4px;
+    left: 500px;
+    color: gray;
+    pointer-events: none;
+
+}
+.check-out {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #2D2D2D;
+    position: absolute;
+    top: 4px;
+    left: 680px;
+    color: gray;
+    pointer-events: none;
+}
+.submit-search {
+    border: none;
+    width: 190px;
+    height: 48px;
+    border-radius: 24px;
+    background-color: #1972B2;
+    color: white;
+    cursor: pointer;
+}
+
+.guests {
+    width: 190px;
+    height: 48px;
+    border-radius: 8px;
+    appearance: none;
+    background-image: url(assets/guest-icon.svg);
+    background-repeat: no-repeat;
+    background-position: left 15px center;
+    background-size: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #2D2D2D;
+    padding-left: 40px;
+    padding-top: 15px;
+}
+
+.guests-label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #2D2D2D;
+    position: absolute;
+    top: 4px;
+    left: 850px;
+    color: gray;
+    pointer-events: none;
+}
+
+.hotel-deals {
+    width: 1140px;
+    height: 60px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hotel-deals h2 {
+    color: #2D2D2D;
+    text-align: left;
+    font-weight: normal;
+}
+
+.hotel-deals p {
+    color: #2D2D2D;
+    font-size: 14px;
+}
+
+
+.gold-coast-deals {
+    width: 1130px;
+    height: 550px;
+    margin-left: 145px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    margin-top: 85px;
+}
+
+
+.gold-coast-deals h2 {
+    font-weight: normal;
+}
+
+.offers {
+    width: 100%;
+    height: max-content;
+    list-style-type: None;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.offers li div {
+    width: 270px;
+    height: 480px;
+    position: relative;
+
+}
+
+
+.offers li div img {
+    height: 203px;
+    width: 100%;
+    border-radius: 15px;
+}
+
+.hotel-image {
+    margin-bottom: 12px;
+}
+.ratings {
+    background-color: #436C1C;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px;
+    margin-top: 12px;
+}
+
+.green-box {
+    background-color: #247C4C;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px;
+    margin-top: 12px;
+}
+
+
+.review {
+    background-color: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 12px;
+}
+
+.number-reviews {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #353535;
+    font-size: 11px;
+}
+
+.hotel-name {
+    color: #2D2D2D;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.hotel-location {
+    color: #2D2D2D;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.current-price {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #2D2D2D;
+}
+
+.slashed-price {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #2D2D2D;
+    text-decoration: line-through;
+    position: relative;
+    top: -2px;
+    background-image: url(assets/info-icon.svg);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 17px 17px;
+    padding-right: 17px;
+    display: inline-block;
+
+}
+
+.hotel-details {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #2D2D2D;
+}
+
+.mates-rates {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    background-image: url(assets/thumbs-up.svg);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: 2em;
+    display: inline-block;
+    background-color: #1A72B3;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-right: 10px;
+    color: white;
+    border: 1px;
+    border-radius: 4px;
+    position: relative;
+    padding-left: 22px;
+}
+
+.membership {
+    border-radius: 15px;
+    border:1px solid gray;
+    appearance: none;
+    outline: none;
+    height: 30px;
+    padding: 10px;
+    width: max-content;
+    color: #749464;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+
+.arrow-next {
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+    border: none;
+    appearance: none;
+    outline: none;
+    position: absolute;
+    top: 90px;
+    right: 8px;
+    background-color: rgba(0,0,0,0.6);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow-next svg {
+    width: 28px;
+    height: 28px;
+    fill: white;
+    pointer-events: none;
+    
+}
+
+
+.arrow-prev {
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+    border: none;
+    appearance: none;
+    outline: none;
+    position: absolute;
+    top: 90px;
+    left: 8px;
+    background-color: rgba(0,0,0,0.6);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.arrow-prev svg {
+    width: 28px;
+    height: 28px;
+    fill: white;
+    pointer-events: none;
+}
